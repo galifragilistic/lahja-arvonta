@@ -1,0 +1,12 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Allow read-only access to lottery results for everyone
+    match /lotteryResults/{document=**} {
+      allow read: if true;
+      allow write: if false; // Only allow writes from Firebase Functions
+    }
+  }
+}
+

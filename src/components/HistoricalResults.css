@@ -1,0 +1,124 @@
+.historical-results {
+  margin-top: 4rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.historical-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c5f2d;
+  margin-bottom: 2rem;
+}
+
+.years-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.year-item {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.year-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1.5rem;
+  background: linear-gradient(135deg, #2c5f2d 0%, #4a8f4e 100%);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.year-header:hover {
+  background: linear-gradient(135deg, #234a24 0%, #3d7740 100%);
+}
+
+.year-label {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: white;
+}
+
+.toggle-icon {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  transition: transform 0.3s ease;
+}
+
+.toggle-icon.expanded {
+  transform: rotate(180deg);
+}
+
+.year-content {
+  padding: 1.5rem;
+  background: #f8f9fa;
+}
+
+.historical-assignments {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.historical-assignment {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1rem;
+  background: white;
+  border-radius: 6px;
+  border-left: 4px solid #2c5f2d;
+}
+
+.historical-giver,
+.historical-receiver {
+  font-size: 1rem;
+  color: #333;
+  flex: 1;
+}
+
+.historical-giver {
+  font-weight: 600;
+  text-align: left;
+}
+
+.historical-receiver {
+  text-align: right;
+}
+
+.historical-arrow {
+  color: #2c5f2d;
+  margin: 0 0.5rem;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .historical-title {
+    font-size: 1.5rem;
+  }
+
+  .year-label {
+    font-size: 1.1rem;
+  }
+
+  .historical-assignments {
+    grid-template-columns: 1fr;
+  }
+
+  .year-content {
+    padding: 1rem;
+  }
+
+  .year-header {
+    padding: 1rem;
+  }
+}
+

@@ -1,0 +1,82 @@
+.lottery-display {
+  margin-bottom: 3rem;
+}
+
+.lottery-year {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #c41e3a;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.assignments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.assignment-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.assignment-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.giver,
+.receiver {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  flex: 1;
+}
+
+.giver {
+  text-align: left;
+}
+
+.receiver {
+  text-align: right;
+}
+
+.arrow {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 1rem;
+}
+
+@media (max-width: 768px) {
+  .lottery-year {
+    font-size: 2rem;
+  }
+
+  .assignments-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .assignment-card {
+    padding: 1.2rem;
+  }
+
+  .giver,
+  .receiver {
+    font-size: 1rem;
+  }
+
+  .arrow {
+    font-size: 1.2rem;
+    margin: 0 0.5rem;
+  }
+}
+
